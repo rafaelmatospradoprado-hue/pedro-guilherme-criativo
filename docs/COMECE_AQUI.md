@@ -48,3 +48,11 @@ O Claude precisa rodar **no seu computador**, não numa máquina da nuvem: a má
 
 ## Chaves (importante)
 Nunca cole chave de API em chat. Se colou, apague essa chave no site do serviço (ElevenLabs: Settings, API Keys) e crie outra. Chave nova vai só no arquivo `.env` da sua pasta, que nunca vai para o GitHub.
+
+## Usando o Claude Code na nuvem (claude.ai/code)
+O ambiente da nuvem tem uma lista de sites liberados. Para o projeto funcionar ali, nas configurações do ambiente (acesso à rede) libere acesso total ou adicione estes endereços:
+- `speech.platform.bing.com` (voz Edge TTS)
+- `assets.mixkit.co` (clipes e fotos do Mixkit)
+- `pypi.org` e `files.pythonhosted.org` (instalar dependências)
+- `github.com` (clonar o repositório)
+Se a organização da conta controla a rede, quem administra precisa liberar. Ferramentas como ffmpeg e Python também precisam existir no ambiente: peça ao Claude para conferir e instalar com o gerenciador do ambiente.
