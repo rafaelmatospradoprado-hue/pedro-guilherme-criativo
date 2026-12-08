@@ -1,6 +1,6 @@
 # Instruções para o Claude neste projeto
 
-Fábrica de criativos em vídeo para Meta Ads (9:16). Leia `README.md`, `docs/FABRICA_DE_CRIATIVOS.md`, `docs/PROCESSO.md`, `docs/CONSELHO_NOTEBOOKLM.md` e `docs/APRENDIZADOS.md` antes de começar.
+Fábrica de criativos em vídeo para Meta Ads (9:16). Leia `README.md`, `docs/FABRICA_DE_CRIATIVOS.md`, `docs/PROCESSO.md`, `docs/CONSELHO_NOTEBOOKLM.md`, `docs/GUERRA_PELA_ATENCAO.md` (gancho em 3 camadas e checklist) e `docs/APRENDIZADOS.md` antes de começar.
 
 ## Regras fixas
 - Orçamento de serviços zero. Nunca habilite faturamento, compre créditos ou crie contas para contornar limite. Voz: Edge TTS (grátis). Não gaste crédito de ElevenLabs ou outras APIs sem perguntar.

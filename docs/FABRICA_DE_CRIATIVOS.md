@@ -9,6 +9,7 @@ Antes de escrever uma palavra, responda:
 - **Objetivo**: venda direta, lead ou conversa no WhatsApp.
 - **Prova**: o que você consegue demonstrar de verdade (número, imagem, demonstração).
 - **Formato**: duração (20 a 25 s para teste, até 60 s), 9:16, destino do anúncio.
+Acrescente duas perguntas que decidem o gancho: (a) o que o público já comprou ou viu que o deixa desconfiado? (b) que cena ou frase faria essa pessoa parar tudo? O método do gancho está em `docs/GUERRA_PELA_ATENCAO.md`. Lembrete central: o criativo não vende, ele compra os primeiros segundos de atenção e leva para a próxima etapa.
 Se faltar algo, diga a suposição no topo do roteiro e siga.
 
 ## 2. Pesquisa de público e referências

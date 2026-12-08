@@ -2,6 +2,13 @@
 
 Registro do que funcionou e do que deu errado nos dois primeiros criativos (Saladas no Pote e Cartinhas de Natal). Leia antes de criar o seu.
 
+## Gancho e atenção (de uma aula de mentoria, detalhes em `GUERRA_PELA_ATENCAO.md`)
+- O criativo não vende: compra atenção e leva para a próxima etapa. Gancho fraco derruba tudo que vem depois.
+- Projete o gancho em 3 camadas (visual, frase, ponte). O primeiro quadro precisa destoar do feed; criativo "feio e diferente" costuma ganhar do polido.
+- Abra loops e feche só no fim; pergunta paradoxal vai na ponte e no corpo.
+- Pesquise o que o público já comprou e viu, para não repetir padrão que ele associa a golpe.
+- Ao testar ganchos, mude só o gancho e mantenha o corpo.
+
 ## Copy e oferta
 - Gancho de curiosidade ganha de gancho de oferta. Ex.: "Não compre lembrancinha de Natal antes de ver o que acontece quando você abre este papel" prende mais que "Quer uma lembrancinha barata?".
 - Dê nome ao método, fácil de falar em voz alta (ex.: "Cartão Dobrável de Fé", "salada no pote em camadas"). Nome difícil trava a locução ("Salada Selada" tropeçava).
