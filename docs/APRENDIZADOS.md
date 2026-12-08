@@ -8,6 +8,9 @@ Registro do que funcionou e do que deu errado nos dois primeiros criativos (Sala
 - Abra loops e feche só no fim; pergunta paradoxal vai na ponte e no corpo.
 - Pesquise o que o público já comprou e viu, para não repetir padrão que ele associa a golpe.
 - Ao testar ganchos, mude só o gancho e mantenha o corpo.
+- Dor específica gera identificação; um criativo por ângulo e por dor, e quando um ângulo valida, lateralize dentro dele.
+- Escreva na ordem das camadas (visual, conceito, argumento) e passe pelo checklist antes de subir: menos criativos, mais validados.
+- Conflito é o gatilho mais forte: use com pontaria, contra uma prática do mercado, sem atacar pessoa ou marca.
 
 ## Copy e oferta
 - Gancho de curiosidade ganha de gancho de oferta. Ex.: "Não compre lembrancinha de Natal antes de ver o que acontece quando você abre este papel" prende mais que "Quer uma lembrancinha barata?".
