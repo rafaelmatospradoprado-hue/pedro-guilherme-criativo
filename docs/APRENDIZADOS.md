@@ -10,6 +10,7 @@ Registro do que funcionou e do que deu errado nos dois primeiros criativos (Sala
 - Ao testar ganchos, mude só o gancho e mantenha o corpo.
 - Dor específica gera identificação; um criativo por ângulo e por dor, e quando um ângulo valida, lateralize dentro dele.
 - Escreva na ordem das camadas (visual, conceito, argumento) e passe pelo checklist antes de subir: menos criativos, mais validados.
+- Criativo é um cubo de 5 variáveis (ângulo, formato, avatar, hook, body). Mude uma por vez e anote na matriz (`examples/ads/matriz_modelo.csv`): criativo bom é intencional, criativo genial é testado com dado.
 - Conflito é o gatilho mais forte: use com pontaria, contra uma prática do mercado, sem atacar pessoa ou marca.
 
 ## Copy e oferta

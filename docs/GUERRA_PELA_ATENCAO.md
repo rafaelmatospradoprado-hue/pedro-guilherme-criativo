@@ -102,5 +102,25 @@ Olhe os três lado a lado, no tamanho do celular.
 13. As camadas estão na ordem: visual, conceito, argumento, sem argumento antes de a pessoa parar?
 14. O visual forte não parece ameaça, golpe nem choque barato?
 
+## 9. O cubo: 5 variáveis independentes
+✔ Criativo é modular, como um cubo mágico: peças que se combinam de muitas formas e **giram separadamente**. Trocar uma sem mexer nas outras gera dezenas de criativos a partir de um só.
+- **Criativo ruim** é combinação aleatória: junta o que achou bonito e torce.
+- **Criativo bom** é combinação intencional: cada peça está lá por um motivo que você sabe explicar.
+- **Criativo genial** é combinação testada com dado: você não acha que funciona, sabe porque mediu. É resposta direta: agiu, obteve resposta, leu o dado e replicou o que deu certo.
+- "Sorte em criativo" é o nome que o amador dá à combinação que ele não sabe repetir. ⚠ Ganhar dinheiro sem saber por que ganhou é o maior risco.
+
+As 5 variáveis:
+1. **Ângulo**: a ideia por trás do criativo, a forma como a conversa é conduzida (ex.: conspiratório, injustiça, descoberta). Não é a mesma coisa que a **grande ideia**, que é a ideia central que as argumentações explicam dentro do criativo. ⚠ A aula só abriu essa diferença e promete aprofundar; os 18 ângulos universais vêm na próxima parte.
+2. **Formato**: a embalagem visual da ideia (podcast, conversa de grupo, tela dividida, reação, edição dinâmica, motion graphics).
+3. **Avatar**: quem fala ou entrega o gancho.
+4. **Hook**: os 3 primeiros segundos; interrompe o padrão e qualifica o público.
+5. **Body**: do segundo 8 ao 40 (🧪), a ponte entre a atenção e a ação.
+
+**Como a fábrica usa o cubo**
+- Cada criativo é uma linha da matriz `examples/ads/matriz_modelo.csv`: anote as 5 variáveis, o ângulo e a dor, e depois os números (taxa de gancho, retenção, CTR, CPA) e a decisão (escalar, variar ou cortar). Sem a linha preenchida, não existe aprendizado.
+- Troque **uma variável por vez**. Nome do arquivo sugerido: `<produto>_<angulo>_<formato>_<hook>`; para variar só o gancho, `..._h2`, `..._h3`.
+- Hoje a máquina cobre bem **formato** (clipes reais com legenda, ou motion graphics), **hook** e **body** (blocos da fala). **Avatar** é o ponto fraco: a voz é sintética e não há pessoa na tela. Se o teste mostrar que falta rosto, use gravação do cliente ou clipe licenciado de pessoa e registre a origem.
+- Ordem sugerida de teste: ângulo e dor primeiro, depois hook, depois body, depois formato e avatar.
+
 ## Falta chegar
-O corpo (estrutura e provas); o CTA em detalhe; a parte da aula sobre ângulos e lateralização com a pesquisa de mercado (o professor disse que vem mais adiante); o exemplo prático de decupagem linha por linha, prometido para o dia 12. Quando chegar, entra aqui.
+Cada uma das 5 variáveis em profundidade (os 18 ângulos universais, as 4 famílias de gancho e a fórmula simples, formato, avatar, body), com a prática e a conclusão. Também prometidos: o corpo e o CTA em detalhe, a decupagem linha por linha do dia 12 e a explicação sobre sobreposição de criativos (a plataforma identificar a intenção por trás do criativo; a resposta chegou cortada). Quando chegar, entra aqui.
