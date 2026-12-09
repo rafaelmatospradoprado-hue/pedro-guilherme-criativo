@@ -12,6 +12,7 @@ Registro do que funcionou e do que deu errado nos dois primeiros criativos (Sala
 - Escreva na ordem das camadas (visual, conceito, argumento) e passe pelo checklist antes de subir: menos criativos, mais validados.
 - Criativo é um cubo de 5 variáveis (ângulo, formato, avatar, hook, body). Mude uma por vez e anote na matriz (`examples/ads/matriz_modelo.csv`): criativo bom é intencional, criativo genial é testado com dado.
 - Ângulo é a lente da comunicação e se escolhe pela pesquisa de público, não pelo gosto; um ângulo novo por criativo de teste. Mecanismo único do problema = causa raiz + inimigo comum.
+- Defina antes o que é "criativo validado" (retorno, dias estáveis, valor investido; para WhatsApp, custo por conversa e por venda). Escala não é aumentar orçamento.
 - Conflito é o gatilho mais forte: use com pontaria, contra uma prática do mercado, sem atacar pessoa ou marca.
 
 ## Copy e oferta

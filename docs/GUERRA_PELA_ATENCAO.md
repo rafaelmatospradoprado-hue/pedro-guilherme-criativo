@@ -129,7 +129,7 @@ As 5 variáveis:
 - ✔ Cada criativo de teste leva um **ângulo novo**. Dez criativos no mesmo ângulo não testam nada. Como variar dentro de um ângulo que validou é o tema que a aula promete mais adiante (a pergunta que define a escala).
 - ✔ Use IA para a pesquisa (dores, medos, desejos, comentários, transcrição de criativos, palavras-chave). Para escrever o ângulo, adapte à mão: copiar o mapa e colar na IA gera texto genérico.
 
-Os 5 primeiros (de 18 universais, o resto ainda vai chegar):
+Os 6 primeiros (de 18 universais, o resto ainda vai chegar):
 
 | Ângulo | Forma de abrir | Por que funciona | Cuidado |
 |---|---|---|---|
@@ -138,6 +138,7 @@ Os 5 primeiros (de 18 universais, o resto ainda vai chegar):
 | 3. Mecanismo único (método tangível) | "o método de 3 passos", "a técnica simples" | Torna concreta uma solução vaga; dar nome e formato ajuda a lembrar. | Fácil de falar em voz alta. |
 | 4. Conspiração e segredo | "o que a indústria esconde de você" | Junta injustiça ("estão escondendo") e curiosidade ("o quê?"). | ⚠ O alvo é uma prática do mercado, nunca pessoa ou marca, e o segredo tem de ser verdadeiro e entregue. Público cético tende a rejeitar. |
 | 5. Paradoxo | "por que fazer X piora Y", "o erro que quase todos cometem" | Quebra uma crença estabelecida, e crença quebrada trava o scroll. | ⚠ Não use "90%" sem base. O paradoxo precisa de payoff no corpo. |
+| 6. Comparação | "X versus Y" | Coloca duas opções lado a lado e deixa a diferença visível. A aula não detalhou mais. | ⚠ Compare métodos, não marcas ou pessoas de terceiros; a comparação tem de ser verdadeira. |
 
 **Mecanismo único do problema** = causa raiz + inimigo comum: explicar por que o inimigo comum impede o resultado. **Mecanismo único da solução** = o jeito novo, com nome e estrutura concreta. Os dois alimentam o gancho, o corpo e a oferta.
 
@@ -147,5 +148,13 @@ Exemplo de aplicação (salada no pote): o inimigo comum é guardar a salada pro
 - No briefing, a pesquisa de público vem antes. Passe a pesquisa para o conselho e peça que ele diga quais ângulos combinam e quais não (prompt 13 de `CONSELHO_NOTEBOOKLM.md`).
 - Um criativo por ângulo, registrado na matriz (`examples/ads/matriz_modelo.csv`, coluna `angulo`).
 
+## 11. Validar: defina antes o que é "criativo validado"
+- ✔ Escala não é aumentar o orçamento nem duplicar a conta. Depende da força do criativo e da estrutura da operação. Criativo fraco tem teto: colocar mais verba nele só queima, e falta público para entregar.
+- ✔ Defina **antes** o que é validado para você. Se validado é "só vende", vai ficar preso; se é "sustenta o resultado com volume", o caminho é outro.
+- 🧪 Critério dado na aula, para resposta direta com VSL ou página: retorno de 2,5 ou mais, por 4 dias estáveis. Só vale junto com o valor investido (o mesmo retorno com pouca verba não prova o mesmo que com muita) e com a leitura do funil e da conversão do front.
+- 🧪 Referência de taxa contada na aula: a cada 10 criativos bem pensados, validar 4 ou 5. É relato, não promessa.
+- ⚠ Para funil de mensagem (WhatsApp), o critério equivalente é custo por conversa e custo por venda, não o retorno de DR. Defina o seu e anote na matriz.
+- Na matriz (`examples/ads/matriz_modelo.csv`), a coluna `decisao` só vira "escalar" quando o critério definido foi batido. Caso contrário, entenda o motivo antes de variar ou cortar.
+
 ## Falta chegar
-Os outros 13 ângulos universais; as 4 famílias de gancho e a fórmula simples; como variar dentro de um ângulo que validou (a lateralização, que o professor chama de pergunta que define a escala); formato, avatar e body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
+Os outros 12 ângulos universais; as 4 famílias de gancho e a fórmula simples; como variar dentro de um ângulo que validou (a lateralização, que o professor chama de pergunta que define a escala); formato (o professor adiantou que é a "embalagem", como formato de grupo de conversa, e vai explicar), avatar e body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
