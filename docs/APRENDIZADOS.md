@@ -13,6 +13,8 @@ Registro do que funcionou e do que deu errado nos dois primeiros criativos (Sala
 - Criativo é um cubo de 5 variáveis (ângulo, formato, avatar, hook, body). Mude uma por vez e anote na matriz (`examples/ads/matriz_modelo.csv`): criativo bom é intencional, criativo genial é testado com dado.
 - Ângulo é a lente da comunicação e se escolhe pela pesquisa de público, não pelo gosto; um ângulo novo por criativo de teste. Mecanismo único do problema = causa raiz + inimigo comum.
 - Defina antes o que é "criativo validado" (retorno, dias estáveis, valor investido; para WhatsApp, custo por conversa e por venda). Escala não é aumentar orçamento.
+- Variação é ângulo vezes formato (ex.: 8 ângulos x 12 formatos), não só trocar gancho ou corpo. Formato nativo da plataforma vence o produzido. Planeje 70% modelando estrutura do que já funciona e 30% novo.
+- Trocar ângulo não é trocar público: o público é o mesmo e se fala com subgrupos cada vez mais específicos.
 - Conflito é o gatilho mais forte: use com pontaria, contra uma prática do mercado, sem atacar pessoa ou marca.
 
 ## Copy e oferta

@@ -127,6 +127,7 @@ As 5 variáveis:
 - ✔ **O ângulo se escolhe pela pesquisa de público**, não pelo gosto. O mesmo ângulo que funciona para um público pode não funcionar para outro. Ex.: um tom conspiratório ("o que a indústria esconde") para um público cético tende a dar errado.
 - ✔ Três erros comuns: escolher o ângulo sem saber por quê; escolher um que não combina com a pesquisa; nem ter feito a pesquisa.
 - ✔ Cada criativo de teste leva um **ângulo novo**. Dez criativos no mesmo ângulo não testam nada. Como variar dentro de um ângulo que validou é o tema que a aula promete mais adiante (a pergunta que define a escala).
+- ✔ **Trocar de ângulo não é trocar de público.** O público é o mesmo; o ângulo é uma porta diferente para ele. Cada ângulo pode falar com subgrupos cada vez mais específicos (mulher, mulher de mais de 45, mãe de dois, mãe de dois no pós-parto). Quanto mais específico, mais identificação, captação e retenção. Falar com um subgrupo não exclui os outros: o público global é enorme, e o criativo só deixa de ser genérico.
 - ✔ Use IA para a pesquisa (dores, medos, desejos, comentários, transcrição de criativos, palavras-chave). Para escrever o ângulo, adapte à mão: copiar o mapa e colar na IA gera texto genérico.
 
 Os 6 primeiros (de 18 universais, o resto ainda vai chegar):
@@ -138,7 +139,7 @@ Os 6 primeiros (de 18 universais, o resto ainda vai chegar):
 | 3. Mecanismo único (método tangível) | "o método de 3 passos", "a técnica simples" | Torna concreta uma solução vaga; dar nome e formato ajuda a lembrar. | Fácil de falar em voz alta. |
 | 4. Conspiração e segredo | "o que a indústria esconde de você" | Junta injustiça ("estão escondendo") e curiosidade ("o quê?"). | ⚠ O alvo é uma prática do mercado, nunca pessoa ou marca, e o segredo tem de ser verdadeiro e entregue. Público cético tende a rejeitar. |
 | 5. Paradoxo | "por que fazer X piora Y", "o erro que quase todos cometem" | Quebra uma crença estabelecida, e crença quebrada trava o scroll. | ⚠ Não use "90%" sem base. O paradoxo precisa de payoff no corpo. |
-| 6. Comparação | "X versus Y" | Coloca duas opções lado a lado e deixa a diferença visível. A aula não detalhou mais. | ⚠ Compare métodos, não marcas ou pessoas de terceiros; a comparação tem de ser verdadeira. |
+| 6. Comparação | "X versus Y" | Simplifica uma decisão complexa em dois lados e deixa a diferença visível. | ⚠ Compare métodos, não marcas ou pessoas de terceiros; a comparação tem de ser verdadeira. |
 
 **Mecanismo único do problema** = causa raiz + inimigo comum: explicar por que o inimigo comum impede o resultado. **Mecanismo único da solução** = o jeito novo, com nome e estrutura concreta. Os dois alimentam o gancho, o corpo e a oferta.
 
@@ -156,5 +157,17 @@ Exemplo de aplicação (salada no pote): o inimigo comum é guardar a salada pro
 - ⚠ Para funil de mensagem (WhatsApp), o critério equivalente é custo por conversa e custo por venda, não o retorno de DR. Defina o seu e anote na matriz.
 - Na matriz (`examples/ads/matriz_modelo.csv`), a coluna `decisao` só vira "escalar" quando o critério definido foi batido. Caso contrário, entenda o motivo antes de variar ou cortar.
 
+## 12. Formato: a embalagem da ideia (variável 2)
+- ✔ **Formato é a embalagem visual da ideia: como mostrar.** O mesmo ângulo, em formatos diferentes, dá resultados diferentes, porque pessoas da mesma idade e com a mesma dor têm gostos e personalidades diferentes (nem todo mundo gosta de podcast).
+- ✔ **Regra-mãe: formato nativo da plataforma vence formato produzido.** Escolha formatos que o público já aceita ver no feed.
+- ✔ **Variação de verdade é ângulo vezes formato.** Um produto com 8 ângulos, cada um em 12 formatos, dá 96 criativos. No mesmo ângulo, a copy mantém a essência e os elementos de conversão e se adapta à linguagem de cada formato; o visual muda por completo. Trocar só o gancho ou só o corpo funciona, mas não deve ser a única fonte de variação.
+- ✔ **Regra 70/30 da produção:** cerca de 70% dos criativos modelam o que já está dando certo (estrutura dos maiores concorrentes) e 30% são coisas novas (ideias próprias, orgânico, sem estrutura invisível). Numa VSL, 70% é manter o mecanismo e 30% é mudar lead e bloco de oferta. Ninguém produz 100% modelado nem 100% novo. ⚠ Modelar é pegar a estrutura, nunca a cópia.
+
+**Como a fábrica usa isso**
+- Formatos que a máquina faz hoje: clipes reais com legenda e voz (edição dinâmica), animação em motion graphics, tela dividida (a receita aceita `split`). Formatos nativos com pessoa (UGC, conversa de grupo, podcast) pedem gravação ou clipe licenciado de pessoa, e hoje são o ponto fraco.
+- ⚠ Voz sintética com clipe de banco pode parecer "produzido". Se a taxa de gancho for baixa, teste um formato mais nativo antes de mexer na oferta.
+- Para cada ângulo que validou, planeje 3 a 5 formatos mantendo a copy. Registre na matriz (coluna `formato`) e use o prompt 14 do conselho para listar candidatos.
+- Planeje a leva com 70/30: de 10 criativos, 7 modelando estrutura de concorrentes e 3 novos.
+
 ## Falta chegar
-Os outros 12 ângulos universais; as 4 famílias de gancho e a fórmula simples; como variar dentro de um ângulo que validou (a lateralização, que o professor chama de pergunta que define a escala); formato (o professor adiantou que é a "embalagem", como formato de grupo de conversa, e vai explicar), avatar e body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
+Os outros 12 ângulos universais; a lista de formatos que a aula promete detalhar; as 4 famílias de gancho e a fórmula simples; avatar e body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
