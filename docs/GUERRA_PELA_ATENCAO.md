@@ -110,7 +110,7 @@ Olhe os três lado a lado, no tamanho do celular.
 - "Sorte em criativo" é o nome que o amador dá à combinação que ele não sabe repetir. ⚠ Ganhar dinheiro sem saber por que ganhou é o maior risco.
 
 As 5 variáveis:
-1. **Ângulo**: a ideia por trás do criativo, a forma como a conversa é conduzida (ex.: conspiratório, injustiça, descoberta). Não é a mesma coisa que a **grande ideia**, que é a ideia central que as argumentações explicam dentro do criativo. ⚠ A aula só abriu essa diferença e promete aprofundar; os 18 ângulos universais vêm na próxima parte.
+1. **Ângulo**: a ideia por trás do criativo, a forma como a conversa é conduzida (ex.: conspiratório, injustiça, descoberta). Não é a mesma coisa que a **grande ideia**, que é a ideia central que as argumentações explicam dentro do criativo. Os ângulos universais estão na seção 10.
 2. **Formato**: a embalagem visual da ideia (podcast, conversa de grupo, tela dividida, reação, edição dinâmica, motion graphics).
 3. **Avatar**: quem fala ou entrega o gancho.
 4. **Hook**: os 3 primeiros segundos; interrompe o padrão e qualifica o público.
@@ -122,5 +122,30 @@ As 5 variáveis:
 - Hoje a máquina cobre bem **formato** (clipes reais com legenda, ou motion graphics), **hook** e **body** (blocos da fala). **Avatar** é o ponto fraco: a voz é sintética e não há pessoa na tela. Se o teste mostrar que falta rosto, use gravação do cliente ou clipe licenciado de pessoa e registre a origem.
 - Ordem sugerida de teste: ângulo e dor primeiro, depois hook, depois body, depois formato e avatar.
 
+## 10. Ângulos: a lente da comunicação (em construção)
+✔ Ângulo é a **lente** pela qual a sua escrita enxerga o assunto: a forma de se comunicar com aquele público, no padrão de comunicação que ele já consome. Não é o público. Cada ângulo tem uma psicologia própria e costuma estar ligado a um medo, a um desejo ou a um conteúdo orgânico que o público já lê.
+- ✔ **O ângulo se escolhe pela pesquisa de público**, não pelo gosto. O mesmo ângulo que funciona para um público pode não funcionar para outro. Ex.: um tom conspiratório ("o que a indústria esconde") para um público cético tende a dar errado.
+- ✔ Três erros comuns: escolher o ângulo sem saber por quê; escolher um que não combina com a pesquisa; nem ter feito a pesquisa.
+- ✔ Cada criativo de teste leva um **ângulo novo**. Dez criativos no mesmo ângulo não testam nada. Como variar dentro de um ângulo que validou é o tema que a aula promete mais adiante (a pergunta que define a escala).
+- ✔ Use IA para a pesquisa (dores, medos, desejos, comentários, transcrição de criativos, palavras-chave). Para escrever o ângulo, adapte à mão: copiar o mapa e colar na IA gera texto genérico.
+
+Os 5 primeiros (de 18 universais, o resto ainda vai chegar):
+
+| Ângulo | Forma de abrir | Por que funciona | Cuidado |
+|---|---|---|---|
+| 1. Descoberta e novidade | "cientistas descobrem", "o novo estudo revela" | O cérebro dá prioridade à informação nova, que pode ser oportunidade ou ameaça. | ⚠ Só cite estudo ou descoberta que exista e que você consiga mostrar. |
+| 2. Causa raiz | "a verdadeira razão de X não é o que te disseram" | Promete resolver na origem, não no sintoma. Quem já tentou de tudo quer isso. | A causa raiz explica por que não funcionou até aqui. |
+| 3. Mecanismo único (método tangível) | "o método de 3 passos", "a técnica simples" | Torna concreta uma solução vaga; dar nome e formato ajuda a lembrar. | Fácil de falar em voz alta. |
+| 4. Conspiração e segredo | "o que a indústria esconde de você" | Junta injustiça ("estão escondendo") e curiosidade ("o quê?"). | ⚠ O alvo é uma prática do mercado, nunca pessoa ou marca, e o segredo tem de ser verdadeiro e entregue. Público cético tende a rejeitar. |
+| 5. Paradoxo | "por que fazer X piora Y", "o erro que quase todos cometem" | Quebra uma crença estabelecida, e crença quebrada trava o scroll. | ⚠ Não use "90%" sem base. O paradoxo precisa de payoff no corpo. |
+
+**Mecanismo único do problema** = causa raiz + inimigo comum: explicar por que o inimigo comum impede o resultado. **Mecanismo único da solução** = o jeito novo, com nome e estrutura concreta. Os dois alimentam o gancho, o corpo e a oferta.
+
+Exemplo de aplicação (salada no pote): o inimigo comum é guardar a salada pronta já com o molho em cima da folha; a causa raiz é a umidade que a amolece; o mecanismo da solução é o pote em camadas. Isso é um ângulo de causa raiz com mecanismo tangível, e o conflito entra como gatilho.
+
+**Como a fábrica usa os ângulos**
+- No briefing, a pesquisa de público vem antes. Passe a pesquisa para o conselho e peça que ele diga quais ângulos combinam e quais não (prompt 13 de `CONSELHO_NOTEBOOKLM.md`).
+- Um criativo por ângulo, registrado na matriz (`examples/ads/matriz_modelo.csv`, coluna `angulo`).
+
 ## Falta chegar
-Cada uma das 5 variáveis em profundidade (os 18 ângulos universais, as 4 famílias de gancho e a fórmula simples, formato, avatar, body), com a prática e a conclusão. Também prometidos: o corpo e o CTA em detalhe, a decupagem linha por linha do dia 12 e a explicação sobre sobreposição de criativos (a plataforma identificar a intenção por trás do criativo; a resposta chegou cortada). Quando chegar, entra aqui.
+Os outros 13 ângulos universais; as 4 famílias de gancho e a fórmula simples; como variar dentro de um ângulo que validou (a lateralização, que o professor chama de pergunta que define a escala); formato, avatar e body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
