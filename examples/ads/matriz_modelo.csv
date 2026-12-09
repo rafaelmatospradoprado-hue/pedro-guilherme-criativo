@@ -1,2 +1,2 @@
-id,produto,angulo,dor,formato,avatar,hook,body,duracao_s,taxa_gancho,retencao,ctr,cpa,decisao,observacao
-exemplo_01,nome do produto,injustica,dor especifica do publico,clipes+legenda,sem rosto (voz sintetica),h1: frase do gancho,b1: resumo do corpo,25,,,,,escalar/variar/cortar,o que aprendeu
+id,produto,angulo,dor,formato,avatar,hook,familia_gancho,emocao,body,duracao_s,taxa_gancho,retencao,ctr,cpa,decisao,observacao
+exemplo_01,nome do produto,injustica,dor especifica do publico,clipes+legenda,sem rosto (voz sintetica),h1: frase do gancho,visual+copy,inveja,b1: resumo do corpo,25,,,,,escalar/variar/cortar,o que aprendeu

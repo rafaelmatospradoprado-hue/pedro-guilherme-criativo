@@ -203,5 +203,27 @@ A cada 10 criativos de peso, cerca de 9 usam 4 ou 5 destes formatos. Não são f
 - ✔ **Aprender não exige verba de tráfego.** Dá para evoluir muito em copy e criativo sem investir nada em anúncio. A renda previsível vem de ter vários criativos validados e de uma campanha estável, não de jogar dinheiro no gerenciador.
 - ✔ **Os formatos valem também para o Instagram orgânico.** Os mesmos formatos nativos, bem feitos, ajudam o perfil a crescer sem anúncio.
 
+## 13. As 4 famílias de gancho e a fórmula simples
+Gancho é a soma de quatro famílias, atacando camadas diferentes do cérebro. Quanto mais famílias juntas, mais forte.
+1. **Visual** (camada 1, cerca de 0,3 s): cor absurda, movimento inesperado, algo visivelmente errado na cena. Faz a pessoa parar antes de entender. O processamento é primitivo, quase neurológico; se o visual não pega, o resto nem é lido.
+2. **Copy** (camada 2): a primeira frase ou fala. Ataca a curiosidade cognitiva com paradoxo, pergunta ou promessa grande.
+3. **Emocional:** ataca um dos pecados capitais. Exemplos da aula: inveja (enquanto você se esforça, outros...), ira (vingança) e luxúria (voltar a ser desejado).
+4. **Crazy:** junta vários gatilhos num frame só (curiosidade, conflito e absurdo). Costuma ser o melhor. ⚠ Só com história verdadeira: não invente fato, prisão, perseguição ou condição pessoal.
+
+**Fórmula simples:** `ângulo + emoção = gancho`. A grande ideia vem da pesquisa de mercado e dos concorrentes; a emoção certa vem do público. Exemplo de estrutura da aula: descoberta (ângulo) + inveja (emoção). Dois elementos já rendem um gancho forte.
+- Para um produto de receitas, uma hipótese de teste: descoberta + conflito ("o erro que faz sua salada virar sopa"). Sem promessa de resultado e sem número inventado.
+
+**O gancho enche a sala; o body vende para quem entrou.** Sala vazia, o melhor vendedor do mundo fala sozinho. O body converte, mas só trabalha com quem o gancho deixou entrar. Por isso, quando um criativo não performa, o primeiro lugar a olhar é o gancho.
+
+**A primeira métrica é a taxa de gancho, não o CPA.** Ter venda ou não não diz se o gancho está bom, e público qualificado não é o mesmo que atenção da maioria. (A aula parou aqui, no começo da explicação da métrica.)
+
+**A conta que mostra por quê** (ilustração, em números redondos):
+- Se a taxa de gancho é 40% em 1.000 impressões, só 400 passam dos 3 s; metade chega a 50% do vídeo e algo como 75 vão até o fim. Com 1% de clique sobre quem ficou, dá menos de 1 clique: não há quem converter.
+- Se a taxa de gancho é 65% nas mesmas 1.000 impressões, 650 passam; 1% de 650 dá 6 a 7 cliques. Já dá para converter.
+- ⚠ A aula aplica o CTR sobre quem ficou. No gerenciador, o CTR é medido sobre as impressões; use a conta como raciocínio de funil, não como previsão.
+- ✔ Dois ganchos quase iguais (mesmo avatar validado, mesma casa, mudando só um item) deram 76 e 40: o detalhe do gancho vale muito.
+
+**Como a fábrica usa:** na matriz de testes, registre a família do gancho e a emoção; ao ler resultado, olhe primeiro a taxa de gancho e só depois retenção, CTR e CPA. O gancho de 3 camadas (seção 4) é a versão em linha do tempo disso.
+
 ## Falta chegar
-Os outros 12 ângulos universais; o fim da lista de formatos (cortada em satisfatório/ASMR) e a lista completa que a aula promete; as 4 famílias de gancho e a fórmula simples; a variável 3 (a aula anunciou, tudo indica o avatar), body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
+Os outros 12 ângulos universais; o fim da lista de formatos (cortada em satisfatório/ASMR) e a lista completa que a aula promete; o resto da explicação sobre a taxa de gancho como primeira métrica; a variável 3 (a aula anunciou, tudo indica o avatar), body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
