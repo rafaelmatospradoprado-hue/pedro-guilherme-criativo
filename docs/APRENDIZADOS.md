@@ -67,3 +67,4 @@ Registro do que funcionou e do que deu errado nos dois primeiros criativos (Sala
 - Detalhe pequeno no gancho pode dobrar a taxa de gancho; teste uma variável por vez.
 - Em funil de x1 o produto é o mecanismo: pode falar do produto e do preço no criativo, sem quebrar a voz do corpo. Ângulo e formato se aplicam no criativo, depois de olhar os concorrentes realmente escalados.
 - Gancho = 4 famílias (visual, copy, emocional, crazy); fórmula simples: ângulo + emoção. Taxa de gancho é a primeira métrica a olhar, antes do CPA. Criativo fraco: olhe o gancho primeiro.
+- Taxa de gancho é métrica personalizada no gerenciador (vídeo de 3 s dividido por impressões). Compare criativos entre si; não existe faixa mágica. Rastreio por UTM mede; rastreamento avançado devolve dados do comprador à campanha.

@@ -215,7 +215,10 @@ Gancho é a soma de quatro famílias, atacando camadas diferentes do cérebro. Q
 
 **O gancho enche a sala; o body vende para quem entrou.** Sala vazia, o melhor vendedor do mundo fala sozinho. O body converte, mas só trabalha com quem o gancho deixou entrar. Por isso, quando um criativo não performa, o primeiro lugar a olhar é o gancho.
 
-**A primeira métrica é a taxa de gancho, não o CPA.** Ter venda ou não não diz se o gancho está bom, e público qualificado não é o mesmo que atenção da maioria. (A aula parou aqui, no começo da explicação da métrica.)
+**A primeira métrica é a taxa de gancho, não o CPA.** Ter venda ou não não diz se o gancho está bom, e público qualificado não é o mesmo que atenção da maioria.
+- **Onde ver:** a taxa de gancho não vem pronta no gerenciador; é uma métrica personalizada que você monta como coluna. A fórmula usual do mercado é reproduções de vídeo de 3 segundos divididas pelas impressões (confira o nome exato das colunas no seu gerenciador).
+- **Rastreio por UTM não é rastreamento avançado.** Uma ferramenta de UTM ajuda a ver métricas que o gerenciador perde, mas só mede. Rastreamento avançado usa o padrão de comportamento de quem compra (do checkout), analisa esse público e devolve a informação para a campanha. O rastreio do gerenciador é fraco; a UTM supre parte disso. Ainda assim, a leitura de gancho e retenção sai do gerenciador.
+- A aula não deu faixas de referência para a taxa de gancho; não invente. Compare criativos entre si, com o mesmo público e o mesmo período.
 
 **A conta que mostra por quê** (ilustração, em números redondos):
 - Se a taxa de gancho é 40% em 1.000 impressões, só 400 passam dos 3 s; metade chega a 50% do vídeo e algo como 75 vão até o fim. Com 1% de clique sobre quem ficou, dá menos de 1 clique: não há quem converter.
@@ -226,4 +229,4 @@ Gancho é a soma de quatro famílias, atacando camadas diferentes do cérebro. Q
 **Como a fábrica usa:** na matriz de testes, registre a família do gancho e a emoção; ao ler resultado, olhe primeiro a taxa de gancho e só depois retenção, CTR e CPA. O gancho de 3 camadas (seção 4) é a versão em linha do tempo disso.
 
 ## Falta chegar
-Os outros 12 ângulos universais; o fim da lista de formatos (cortada em satisfatório/ASMR) e a lista completa que a aula promete; o resto da explicação sobre a taxa de gancho como primeira métrica; a variável 3 (a aula anunciou, tudo indica o avatar), body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
+Os outros 12 ângulos universais; o fim da lista de formatos (cortada em satisfatório/ASMR) e a lista completa que a aula promete; as faixas de referência da taxa de gancho e a segunda métrica a olhar, se a aula der; a variável 3 (a aula anunciou, tudo indica o avatar), body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
