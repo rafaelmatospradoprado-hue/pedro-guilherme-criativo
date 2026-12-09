@@ -197,5 +197,11 @@ A cada 10 criativos de peso, cerca de 9 usam 4 ou 5 destes formatos. Não são f
 
 **Para a fábrica:** os formatos sem pessoa que já saem hoje são notícia, headline estática e satisfatório/ASMR com clipes reais. Para um produto sem pessoa na tela (ex.: e-book de receitas), o satisfatório com preparo e a headline estática são os primeiros a testar.
 
+### Onde aplicar: criativo, não oferta; e o caso do x1
+- ✔ **Ângulos e formatos entram no criativo, não na oferta.** Antes de aplicá-los, confira a base: você olhou os 10 concorrentes mais escalados do nicho? O "escalado" é de fato escalado ou só tem 300 a 500 anúncios? Fez pesquisa de público? Escolheu a oferta certa? Pergunta ampla demais ("como aplico isso numa oferta de receitas?") não tem resposta sem esse diagnóstico.
+- ✔ **Funil de x1 (conversa no WhatsApp) é mais objetivo.** O produto costuma ser uma ferramenta que a pessoa já precisa, então o mecanismo único da solução é o próprio produto e não exige uma grande argumentação. Nesse funil não há problema em falar do produto e até do preço no criativo. A regra de não quebrar o clima continua: o fechamento mantém a mesma voz do corpo.
+- ✔ **Aprender não exige verba de tráfego.** Dá para evoluir muito em copy e criativo sem investir nada em anúncio. A renda previsível vem de ter vários criativos validados e de uma campanha estável, não de jogar dinheiro no gerenciador.
+- ✔ **Os formatos valem também para o Instagram orgânico.** Os mesmos formatos nativos, bem feitos, ajudam o perfil a crescer sem anúncio.
+
 ## Falta chegar
-Os outros 12 ângulos universais; o fim da lista de formatos (cortada em satisfatório/ASMR) e a lista completa que a aula promete; as 4 famílias de gancho e a fórmula simples; avatar e body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
+Os outros 12 ângulos universais; o fim da lista de formatos (cortada em satisfatório/ASMR) e a lista completa que a aula promete; as 4 famílias de gancho e a fórmula simples; a variável 3 (a aula anunciou, tudo indica o avatar), body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.

@@ -65,3 +65,4 @@ Registro do que funcionou e do que deu errado nos dois primeiros criativos (Sala
 - Parecer anúncio derruba a atenção: UGC e POV (cara de orgânico) ganham de estúdio e motion graphics. O fechamento mantém a voz do corpo, sem virar leilão de preço.
 - Formatos de alta performance (UGC, depoimento, react, POV, podcast, carro, notícia, antes e depois, headline, satisfatório): sem pessoa na tela, comece por notícia, headline estática e satisfatório com clipes reais. Se UGC não converte, revise realismo, edição e combinação com o ângulo antes de culpar o formato.
 - Detalhe pequeno no gancho pode dobrar a taxa de gancho; teste uma variável por vez.
+- Em funil de x1 o produto é o mecanismo: pode falar do produto e do preço no criativo, sem quebrar a voz do corpo. Ângulo e formato se aplicam no criativo, depois de olhar os concorrentes realmente escalados.
