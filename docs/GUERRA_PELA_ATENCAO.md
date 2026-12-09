@@ -160,12 +160,15 @@ Exemplo de aplicação (salada no pote): o inimigo comum é guardar a salada pro
 ## 12. Formato: a embalagem da ideia (variável 2)
 - ✔ **Formato é a embalagem visual da ideia: como mostrar.** O mesmo ângulo, em formatos diferentes, dá resultados diferentes, porque pessoas da mesma idade e com a mesma dor têm gostos e personalidades diferentes (nem todo mundo gosta de podcast).
 - ✔ **Regra-mãe: formato nativo da plataforma vence formato produzido.** Escolha formatos que o público já aceita ver no feed.
+- ✔ **Por quê:** UGC e POV parecem conteúdo orgânico e ganham de estúdio e motion graphics, que "gritam anúncio". O cérebro baixa a guarda para o que parece gente e levanta a defesa para o que parece propaganda.
+- ✔ **Você produz criativo, não anúncio.** O vídeo passa um conhecimento por uma comunicação e um formato, e leva a uma ação, sem soar como anúncio. Muito criativo bom perde a conversão por causa do próprio criativo.
+- ✔ **O CTA não pode quebrar o clima.** Um vídeo que prendeu a atenção e termina com o grito de "clique em saiba mais, hoje por apenas R$ X" desfaz o trabalho. O fechamento continua a mesma voz e o mesmo assunto do corpo; a oferta entra como consequência natural.
 - ✔ **Variação de verdade é ângulo vezes formato.** Um produto com 8 ângulos, cada um em 12 formatos, dá 96 criativos. No mesmo ângulo, a copy mantém a essência e os elementos de conversão e se adapta à linguagem de cada formato; o visual muda por completo. Trocar só o gancho ou só o corpo funciona, mas não deve ser a única fonte de variação.
 - ✔ **Regra 70/30 da produção:** cerca de 70% dos criativos modelam o que já está dando certo (estrutura dos maiores concorrentes) e 30% são coisas novas (ideias próprias, orgânico, sem estrutura invisível). Numa VSL, 70% é manter o mecanismo e 30% é mudar lead e bloco de oferta. Ninguém produz 100% modelado nem 100% novo. ⚠ Modelar é pegar a estrutura, nunca a cópia.
 
 **Como a fábrica usa isso**
 - Formatos que a máquina faz hoje: clipes reais com legenda e voz (edição dinâmica), animação em motion graphics, tela dividida (a receita aceita `split`). Formatos nativos com pessoa (UGC, conversa de grupo, podcast) pedem gravação ou clipe licenciado de pessoa, e hoje são o ponto fraco.
-- ⚠ Voz sintética com clipe de banco pode parecer "produzido". Se a taxa de gancho for baixa, teste um formato mais nativo antes de mexer na oferta.
+- ⚠ Voz sintética com clipe de banco pode parecer "produzido". Motion graphics e cartão de oferta cedo demais denunciam anúncio. Prefira clipe real, legenda no estilo nativo, voz natural e cartão final discreto e curto. Se a taxa de gancho for baixa, teste um formato mais nativo antes de mexer na oferta.
 - Para cada ângulo que validou, planeje 3 a 5 formatos mantendo a copy. Registre na matriz (coluna `formato`) e use o prompt 14 do conselho para listar candidatos.
 - Planeje a leva com 70/30: de 10 criativos, 7 modelando estrutura de concorrentes e 3 novos.
 

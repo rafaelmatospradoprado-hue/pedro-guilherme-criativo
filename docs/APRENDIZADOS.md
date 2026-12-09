@@ -62,3 +62,4 @@ Registro do que funcionou e do que deu errado nos dois primeiros criativos (Sala
 - A voz é sintética; locução humana faz diferença em conversão. A edição lê `voz.mp3` e `fala.json`, então dá para trocar depois.
 - `bg_natal.py` recria o fundo de forma aproximada (o vídeo do exemplo usou uma versão feita à mão); há uma emenda leve perto da vela. Se incomodar, use só flocos e poeira.
 - Os exemplos `saladas_v2` dependem de clipes que não estão no repositório (foram do dono do produto); use-os só como modelo de receita.
+- Parecer anúncio derruba a atenção: UGC e POV (cara de orgânico) ganham de estúdio e motion graphics. O fechamento mantém a voz do corpo, sem virar leilão de preço.
