@@ -172,5 +172,30 @@ Exemplo de aplicação (salada no pote): o inimigo comum é guardar a salada pro
 - Para cada ângulo que validou, planeje 3 a 5 formatos mantendo a copy. Registre na matriz (coluna `formato`) e use o prompt 14 do conselho para listar candidatos.
 - Planeje a leva com 70/30: de 10 criativos, 7 modelando estrutura de concorrentes e 3 novos.
 
+### Formatos de alta performance (lista da aula)
+A cada 10 criativos de peso, cerca de 9 usam 4 ou 5 destes formatos. Não são fórmulas milagrosas; só rendem quando o formato combina com o ângulo e a execução é boa.
+
+| Formato | Ideia | A fábrica faz hoje? |
+|---|---|---|
+| UGC | pessoa comum falando para a câmera do celular; autenticidade vale mais que produção | Não (precisa de pessoa ou IA realista) |
+| Depoimento real | cliente mostrando o resultado; prova social vale mais que promessa | Só com depoimento real e autorizado |
+| Green screen / react | pessoa reagindo a algo na tela; curiosidade dupla (o que vê e o que diz) | Parcial (tela dividida com clipe e voz) |
+| POV | a câmera mostra a cena pelos olhos do personagem; identificação imersiva | Parcial (clipe em primeira pessoa) |
+| Podcast | conversa informal com microfone à vista; intimidade e bastidor | Não |
+| Carro / casual | pessoa falando num momento do dia, sem pauta; vulnerabilidade autêntica | Não |
+| Notícia / jornalismo | estilo reportagem com texto formal sobreposto; empresta autoridade | Sim (clipe, tarja e texto) |
+| Antes e depois | transformação lado a lado; prova instantânea | ⚠ Alto risco de rejeição e de política; nunca enganoso |
+| Headline estática | texto grande sobre imagem ou vídeo ao fundo; promessa clara, sem rodeio | Sim |
+| Satisfatório / ASMR | imagem e som que agradam por si; a aula foi cortada aqui | Sim (clipes reais de preparo, sem pessoa) |
+
+**Lições do trecho**
+- ✔ Se o UGC não converte, não culpe o formato: confira se a pessoa (ou a IA) parece real, se a edição é dinâmica e simples e se o formato combina com o ângulo.
+- ✔ Pequenos detalhes mudam muito o gancho. Exemplo da aula: dois ganchos quase iguais, com o mesmo avatar validado e a mesma casa, mudando só a menção a um item (o carro), tiveram taxa de gancho de 76 contra 40. Teste uma coisa por vez.
+- ✔ Um gancho de reportagem (abertura de telejornal) emendado em um corpo UGC pode funcionar: o formato do gancho não precisa ser o do corpo.
+- ✔ Existem ferramentas de IA específicas para fazer ganchos em vídeo. São pagas: só entram na fábrica com aprovação (orçamento zero).
+- ⚠ Antes e depois pede experiência e política: na fábrica, só com resultado real e autorizado, nunca com promessa de resultado.
+
+**Para a fábrica:** os formatos sem pessoa que já saem hoje são notícia, headline estática e satisfatório/ASMR com clipes reais. Para um produto sem pessoa na tela (ex.: e-book de receitas), o satisfatório com preparo e a headline estática são os primeiros a testar.
+
 ## Falta chegar
-Os outros 12 ângulos universais; a lista de formatos que a aula promete detalhar; as 4 famílias de gancho e a fórmula simples; avatar e body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.
+Os outros 12 ângulos universais; o fim da lista de formatos (cortada em satisfatório/ASMR) e a lista completa que a aula promete; as 4 famílias de gancho e a fórmula simples; avatar e body em profundidade; o CTA; a decupagem do dia 12; e a explicação sobre sobreposição de criativos (a resposta chegou cortada). Quando chegar, entra aqui.

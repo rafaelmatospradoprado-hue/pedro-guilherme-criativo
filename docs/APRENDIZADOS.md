@@ -63,3 +63,5 @@ Registro do que funcionou e do que deu errado nos dois primeiros criativos (Sala
 - `bg_natal.py` recria o fundo de forma aproximada (o vídeo do exemplo usou uma versão feita à mão); há uma emenda leve perto da vela. Se incomodar, use só flocos e poeira.
 - Os exemplos `saladas_v2` dependem de clipes que não estão no repositório (foram do dono do produto); use-os só como modelo de receita.
 - Parecer anúncio derruba a atenção: UGC e POV (cara de orgânico) ganham de estúdio e motion graphics. O fechamento mantém a voz do corpo, sem virar leilão de preço.
+- Formatos de alta performance (UGC, depoimento, react, POV, podcast, carro, notícia, antes e depois, headline, satisfatório): sem pessoa na tela, comece por notícia, headline estática e satisfatório com clipes reais. Se UGC não converte, revise realismo, edição e combinação com o ângulo antes de culpar o formato.
+- Detalhe pequeno no gancho pode dobrar a taxa de gancho; teste uma variável por vez.
